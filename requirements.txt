@@ -1,0 +1,13 @@
+numpy
+pandas
+opencv-python
+tensorflow>=2.10
+keras
+mlflow
+dvc
+streamlit
+fastapi
+uvicorn
+pillow
+pytest
+prometheus-client
